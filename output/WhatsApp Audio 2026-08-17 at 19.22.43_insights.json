@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "source_transcript_path": "/Users/pranavmengi/audio_insights_nlp/output/WhatsApp Audio 2026-08-17 at 19.22.43_transcript.json",
+  "source_absa_path": "/Users/pranavmengi/audio_insights_nlp/output/WhatsApp Audio 2026-08-17 at 19.22.43_absa.json",
+  "audio_path": "/Users/pranavmengi/audio_insights_nlp/data/uploads/WhatsApp Audio 2026-08-17 at 19.22.43.opus",
+  "audio_duration_sec": 30.274,
+  "detected_language": "hi",
+  "executive_summary": "The language is natural language processing . NLP is a form of language that can be translated into phrases such as \"natural language\" and \"languageless\"",
+  "summarization_model": "sshleifer/distilbart-cnn-12-6",
+  "overall_sentiment": "NEUTRAL",
+  "aspect_highlights": [],
+  "top_positive_aspect": null,
+  "top_negative_aspect": null,
+  "action_items": [],
+  "processing_time_sec": 3.698
+}

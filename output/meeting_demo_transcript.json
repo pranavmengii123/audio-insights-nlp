@@ -1,0 +1,674 @@
+{
+  "schema_version": "1.0",
+  "audio_path": "data/sample_audio/meeting_demo.wav",
+  "audio_duration_sec": 34.042,
+  "detected_language": "en",
+  "language_probability": 0.9971,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 2.92,
+      "text": "Thanks everyone for joining today's product review call.",
+      "avg_logprob": -0.1388,
+      "no_speech_prob": 0.048,
+      "compression_ratio": 1.5585,
+      "words": [
+        {
+          "word": "Thanks",
+          "start": 0.0,
+          "end": 0.22,
+          "probability": 0.8368
+        },
+        {
+          "word": "everyone",
+          "start": 0.22,
+          "end": 0.68,
+          "probability": 0.9545
+        },
+        {
+          "word": "for",
+          "start": 0.68,
+          "end": 0.94,
+          "probability": 0.9965
+        },
+        {
+          "word": "joining",
+          "start": 0.94,
+          "end": 1.28,
+          "probability": 0.9962
+        },
+        {
+          "word": "today's",
+          "start": 1.28,
+          "end": 1.82,
+          "probability": 0.9671
+        },
+        {
+          "word": "product",
+          "start": 1.82,
+          "end": 2.1,
+          "probability": 0.9308
+        },
+        {
+          "word": "review",
+          "start": 2.1,
+          "end": 2.48,
+          "probability": 0.9936
+        },
+        {
+          "word": "call.",
+          "start": 2.48,
+          "end": 2.92,
+          "probability": 0.9706
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 3.28,
+      "end": 6.76,
+      "text": "Overall, I'm really impressed with the build quality of the new hardware.",
+      "avg_logprob": -0.1388,
+      "no_speech_prob": 0.048,
+      "compression_ratio": 1.5585,
+      "words": [
+        {
+          "word": "Overall,",
+          "start": 3.28,
+          "end": 3.66,
+          "probability": 0.9832
+        },
+        {
+          "word": "I'm",
+          "start": 4.1,
+          "end": 4.26,
+          "probability": 0.9853
+        },
+        {
+          "word": "really",
+          "start": 4.26,
+          "end": 4.5,
+          "probability": 0.9976
+        },
+        {
+          "word": "impressed",
+          "start": 4.5,
+          "end": 4.84,
+          "probability": 0.9988
+        },
+        {
+          "word": "with",
+          "start": 4.84,
+          "end": 5.14,
+          "probability": 0.9988
+        },
+        {
+          "word": "the",
+          "start": 5.14,
+          "end": 5.3,
+          "probability": 0.9989
+        },
+        {
+          "word": "build",
+          "start": 5.3,
+          "end": 5.48,
+          "probability": 0.9722
+        },
+        {
+          "word": "quality",
+          "start": 5.48,
+          "end": 5.9,
+          "probability": 0.9967
+        },
+        {
+          "word": "of",
+          "start": 5.9,
+          "end": 6.12,
+          "probability": 0.9991
+        },
+        {
+          "word": "the",
+          "start": 6.12,
+          "end": 6.24,
+          "probability": 0.9993
+        },
+        {
+          "word": "new",
+          "start": 6.24,
+          "end": 6.4,
+          "probability": 0.9972
+        },
+        {
+          "word": "hardware.",
+          "start": 6.4,
+          "end": 6.76,
+          "probability": 0.9736
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 7.22,
+      "end": 8.64,
+      "text": "It feels premium and durable.",
+      "avg_logprob": -0.1388,
+      "no_speech_prob": 0.048,
+      "compression_ratio": 1.5585,
+      "words": [
+        {
+          "word": "It",
+          "start": 7.22,
+          "end": 7.34,
+          "probability": 0.9901
+        },
+        {
+          "word": "feels",
+          "start": 7.34,
+          "end": 7.64,
+          "probability": 0.9981
+        },
+        {
+          "word": "premium",
+          "start": 7.64,
+          "end": 8.1,
+          "probability": 0.9984
+        },
+        {
+          "word": "and",
+          "start": 8.1,
+          "end": 8.36,
+          "probability": 0.9948
+        },
+        {
+          "word": "durable.",
+          "start": 8.36,
+          "end": 8.64,
+          "probability": 0.9991
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 9.06,
+      "end": 13.1,
+      "text": "However, I have to say the customer support experience has been frustrating.",
+      "avg_logprob": -0.1388,
+      "no_speech_prob": 0.048,
+      "compression_ratio": 1.5585,
+      "words": [
+        {
+          "word": "However,",
+          "start": 9.06,
+          "end": 9.42,
+          "probability": 0.9925
+        },
+        {
+          "word": "I",
+          "start": 9.8,
+          "end": 9.9,
+          "probability": 0.9946
+        },
+        {
+          "word": "have",
+          "start": 9.9,
+          "end": 10.06,
+          "probability": 0.9993
+        },
+        {
+          "word": "to",
+          "start": 10.06,
+          "end": 10.18,
+          "probability": 0.9996
+        },
+        {
+          "word": "say",
+          "start": 10.18,
+          "end": 10.4,
+          "probability": 0.9997
+        },
+        {
+          "word": "the",
+          "start": 10.4,
+          "end": 10.56,
+          "probability": 0.9845
+        },
+        {
+          "word": "customer",
+          "start": 10.56,
+          "end": 10.98,
+          "probability": 0.9849
+        },
+        {
+          "word": "support",
+          "start": 10.98,
+          "end": 11.28,
+          "probability": 0.9879
+        },
+        {
+          "word": "experience",
+          "start": 11.28,
+          "end": 12.02,
+          "probability": 0.9992
+        },
+        {
+          "word": "has",
+          "start": 12.02,
+          "end": 12.32,
+          "probability": 0.9983
+        },
+        {
+          "word": "been",
+          "start": 12.32,
+          "end": 12.54,
+          "probability": 0.9995
+        },
+        {
+          "word": "frustrating.",
+          "start": 12.54,
+          "end": 13.1,
+          "probability": 0.9968
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 13.5,
+      "end": 18.26,
+      "text": "Response times average over 3 days, which isn't acceptable for enterprise clients.",
+      "avg_logprob": -0.1388,
+      "no_speech_prob": 0.048,
+      "compression_ratio": 1.5585,
+      "words": [
+        {
+          "word": "Response",
+          "start": 13.5,
+          "end": 13.88,
+          "probability": 0.9578
+        },
+        {
+          "word": "times",
+          "start": 13.88,
+          "end": 14.3,
+          "probability": 0.5407
+        },
+        {
+          "word": "average",
+          "start": 14.3,
+          "end": 14.68,
+          "probability": 0.963
+        },
+        {
+          "word": "over",
+          "start": 14.68,
+          "end": 15.02,
+          "probability": 0.9977
+        },
+        {
+          "word": "3",
+          "start": 15.02,
+          "end": 15.3,
+          "probability": 0.3711
+        },
+        {
+          "word": "days,",
+          "start": 15.3,
+          "end": 15.64,
+          "probability": 0.9955
+        },
+        {
+          "word": "which",
+          "start": 15.96,
+          "end": 16.18,
+          "probability": 0.9903
+        },
+        {
+          "word": "isn't",
+          "start": 16.18,
+          "end": 16.5,
+          "probability": 0.9971
+        },
+        {
+          "word": "acceptable",
+          "start": 16.5,
+          "end": 17.02,
+          "probability": 0.9985
+        },
+        {
+          "word": "for",
+          "start": 17.02,
+          "end": 17.22,
+          "probability": 0.9989
+        },
+        {
+          "word": "enterprise",
+          "start": 17.22,
+          "end": 17.62,
+          "probability": 0.8737
+        },
+        {
+          "word": "clients.",
+          "start": 17.62,
+          "end": 18.26,
+          "probability": 0.9975
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 18.66,
+      "end": 23.44,
+      "text": "On pricing, the new subscription tier is competitive compared to our main rival, though",
+      "avg_logprob": -0.1388,
+      "no_speech_prob": 0.048,
+      "compression_ratio": 1.5585,
+      "words": [
+        {
+          "word": "On",
+          "start": 18.66,
+          "end": 18.82,
+          "probability": 0.9919
+        },
+        {
+          "word": "pricing,",
+          "start": 18.82,
+          "end": 19.2,
+          "probability": 0.9846
+        },
+        {
+          "word": "the",
+          "start": 19.64,
+          "end": 19.74,
+          "probability": 0.9934
+        },
+        {
+          "word": "new",
+          "start": 19.74,
+          "end": 19.92,
+          "probability": 0.9985
+        },
+        {
+          "word": "subscription",
+          "start": 19.92,
+          "end": 20.4,
+          "probability": 0.9923
+        },
+        {
+          "word": "tier",
+          "start": 20.4,
+          "end": 20.84,
+          "probability": 0.999
+        },
+        {
+          "word": "is",
+          "start": 20.84,
+          "end": 21.04,
+          "probability": 0.9988
+        },
+        {
+          "word": "competitive",
+          "start": 21.04,
+          "end": 21.52,
+          "probability": 0.9986
+        },
+        {
+          "word": "compared",
+          "start": 21.52,
+          "end": 21.9,
+          "probability": 0.9954
+        },
+        {
+          "word": "to",
+          "start": 21.9,
+          "end": 22.26,
+          "probability": 0.9997
+        },
+        {
+          "word": "our",
+          "start": 22.26,
+          "end": 22.4,
+          "probability": 0.9992
+        },
+        {
+          "word": "main",
+          "start": 22.4,
+          "end": 22.62,
+          "probability": 0.9991
+        },
+        {
+          "word": "rival,",
+          "start": 22.62,
+          "end": 22.94,
+          "probability": 0.9982
+        },
+        {
+          "word": "though",
+          "start": 23.3,
+          "end": 23.44,
+          "probability": 0.9875
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 23.44,
+      "end": 26.36,
+      "text": "some customers still find the onboarding fee a bit steep.",
+      "avg_logprob": -0.1388,
+      "no_speech_prob": 0.048,
+      "compression_ratio": 1.5585,
+      "words": [
+        {
+          "word": "some",
+          "start": 23.44,
+          "end": 23.66,
+          "probability": 0.9948
+        },
+        {
+          "word": "customers",
+          "start": 23.66,
+          "end": 24.18,
+          "probability": 0.997
+        },
+        {
+          "word": "still",
+          "start": 24.18,
+          "end": 24.48,
+          "probability": 0.9995
+        },
+        {
+          "word": "find",
+          "start": 24.48,
+          "end": 24.8,
+          "probability": 0.9989
+        },
+        {
+          "word": "the",
+          "start": 24.8,
+          "end": 24.98,
+          "probability": 0.9982
+        },
+        {
+          "word": "onboarding",
+          "start": 24.98,
+          "end": 25.52,
+          "probability": 0.9275
+        },
+        {
+          "word": "fee",
+          "start": 25.52,
+          "end": 25.74,
+          "probability": 0.9944
+        },
+        {
+          "word": "a",
+          "start": 25.74,
+          "end": 25.86,
+          "probability": 0.999
+        },
+        {
+          "word": "bit",
+          "start": 25.86,
+          "end": 26.0,
+          "probability": 0.9988
+        },
+        {
+          "word": "steep.",
+          "start": 26.0,
+          "end": 26.36,
+          "probability": 0.9904
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 26.36,
+      "end": 30.4,
+      "text": "On a positive note, the delivery logistics team has been excellent.",
+      "avg_logprob": -0.2175,
+      "no_speech_prob": 0.1541,
+      "compression_ratio": 1.2018,
+      "words": [
+        {
+          "word": "On",
+          "start": 26.36,
+          "end": 26.86,
+          "probability": 0.6568
+        },
+        {
+          "word": "a",
+          "start": 26.86,
+          "end": 26.98,
+          "probability": 0.9975
+        },
+        {
+          "word": "positive",
+          "start": 26.98,
+          "end": 27.34,
+          "probability": 0.993
+        },
+        {
+          "word": "note,",
+          "start": 27.34,
+          "end": 27.74,
+          "probability": 0.9989
+        },
+        {
+          "word": "the",
+          "start": 28.08,
+          "end": 28.16,
+          "probability": 0.9829
+        },
+        {
+          "word": "delivery",
+          "start": 28.16,
+          "end": 28.56,
+          "probability": 0.7855
+        },
+        {
+          "word": "logistics",
+          "start": 28.56,
+          "end": 29.12,
+          "probability": 0.9818
+        },
+        {
+          "word": "team",
+          "start": 29.12,
+          "end": 29.54,
+          "probability": 0.9989
+        },
+        {
+          "word": "has",
+          "start": 29.54,
+          "end": 29.76,
+          "probability": 0.9981
+        },
+        {
+          "word": "been",
+          "start": 29.76,
+          "end": 29.98,
+          "probability": 0.9993
+        },
+        {
+          "word": "excellent.",
+          "start": 29.98,
+          "end": 30.4,
+          "probability": 0.9975
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 30.74,
+      "end": 33.62,
+      "text": "Shipments are arriving two days ahead of schedule consistently.",
+      "avg_logprob": -0.2175,
+      "no_speech_prob": 0.1541,
+      "compression_ratio": 1.2018,
+      "words": [
+        {
+          "word": "Shipments",
+          "start": 30.74,
+          "end": 31.18,
+          "probability": 0.9901
+        },
+        {
+          "word": "are",
+          "start": 31.18,
+          "end": 31.36,
+          "probability": 0.9975
+        },
+        {
+          "word": "arriving",
+          "start": 31.36,
+          "end": 31.72,
+          "probability": 0.9983
+        },
+        {
+          "word": "two",
+          "start": 31.72,
+          "end": 32.0,
+          "probability": 0.8416
+        },
+        {
+          "word": "days",
+          "start": 32.0,
+          "end": 32.32,
+          "probability": 0.9994
+        },
+        {
+          "word": "ahead",
+          "start": 32.32,
+          "end": 32.52,
+          "probability": 0.9977
+        },
+        {
+          "word": "of",
+          "start": 32.52,
+          "end": 32.72,
+          "probability": 0.9995
+        },
+        {
+          "word": "schedule",
+          "start": 32.72,
+          "end": 33.04,
+          "probability": 0.9974
+        },
+        {
+          "word": "consistently.",
+          "start": 33.04,
+          "end": 33.62,
+          "probability": 0.9811
+        }
+      ]
+    }
+  ],
+  "model_info": {
+    "engine": "faster-whisper",
+    "model_size": "small",
+    "compute_type": "int8",
+    "device": "cpu"
+  },
+  "processing_time_sec": 8.825,
+  "real_time_factor": 0.2592
+}

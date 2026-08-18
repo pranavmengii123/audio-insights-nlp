@@ -1,0 +1,183 @@
+{
+  "schema_version": "1.0",
+  "audio_path": "/Users/pranavmengi/Downloads/WhatsApp Audio 2026-08-17 at 18.21.52.opus",
+  "audio_duration_sec": 12.694,
+  "detected_language": "en",
+  "language_probability": 0.9933,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.34,
+      "end": 5.14,
+      "text": "I think we need to work on this project very soon.",
+      "avg_logprob": -0.1974,
+      "no_speech_prob": 0.0055,
+      "compression_ratio": 1.2105,
+      "words": [
+        {
+          "word": "I",
+          "start": 0.34,
+          "end": 0.84,
+          "probability": 0.9103
+        },
+        {
+          "word": "think",
+          "start": 0.84,
+          "end": 1.16,
+          "probability": 0.9959
+        },
+        {
+          "word": "we",
+          "start": 1.16,
+          "end": 1.44,
+          "probability": 0.9615
+        },
+        {
+          "word": "need",
+          "start": 1.44,
+          "end": 1.58,
+          "probability": 0.9883
+        },
+        {
+          "word": "to",
+          "start": 1.58,
+          "end": 1.78,
+          "probability": 0.9972
+        },
+        {
+          "word": "work",
+          "start": 1.78,
+          "end": 1.98,
+          "probability": 0.9949
+        },
+        {
+          "word": "on",
+          "start": 1.98,
+          "end": 2.26,
+          "probability": 0.9948
+        },
+        {
+          "word": "this",
+          "start": 2.26,
+          "end": 2.5,
+          "probability": 0.9824
+        },
+        {
+          "word": "project",
+          "start": 2.5,
+          "end": 2.94,
+          "probability": 0.9954
+        },
+        {
+          "word": "very",
+          "start": 2.94,
+          "end": 3.74,
+          "probability": 0.9757
+        },
+        {
+          "word": "soon.",
+          "start": 3.74,
+          "end": 5.14,
+          "probability": 0.9913
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 5.8,
+      "end": 12.38,
+      "text": "This project has to be submitted to our HOD as soon as possible.",
+      "avg_logprob": -0.1974,
+      "no_speech_prob": 0.0055,
+      "compression_ratio": 1.2105,
+      "words": [
+        {
+          "word": "This",
+          "start": 5.8,
+          "end": 6.38,
+          "probability": 0.9588
+        },
+        {
+          "word": "project",
+          "start": 6.38,
+          "end": 6.78,
+          "probability": 0.9964
+        },
+        {
+          "word": "has",
+          "start": 6.78,
+          "end": 7.04,
+          "probability": 0.9767
+        },
+        {
+          "word": "to",
+          "start": 7.04,
+          "end": 7.24,
+          "probability": 0.9987
+        },
+        {
+          "word": "be",
+          "start": 7.24,
+          "end": 7.36,
+          "probability": 0.987
+        },
+        {
+          "word": "submitted",
+          "start": 7.36,
+          "end": 7.82,
+          "probability": 0.995
+        },
+        {
+          "word": "to",
+          "start": 7.82,
+          "end": 8.6,
+          "probability": 0.9877
+        },
+        {
+          "word": "our",
+          "start": 8.6,
+          "end": 9.34,
+          "probability": 0.8082
+        },
+        {
+          "word": "HOD",
+          "start": 9.34,
+          "end": 9.86,
+          "probability": 0.9302
+        },
+        {
+          "word": "as",
+          "start": 9.86,
+          "end": 11.68,
+          "probability": 0.9184
+        },
+        {
+          "word": "soon",
+          "start": 11.68,
+          "end": 11.9,
+          "probability": 0.9925
+        },
+        {
+          "word": "as",
+          "start": 11.9,
+          "end": 12.02,
+          "probability": 0.9976
+        },
+        {
+          "word": "possible.",
+          "start": 12.02,
+          "end": 12.38,
+          "probability": 0.9973
+        }
+      ]
+    }
+  ],
+  "model_info": {
+    "engine": "faster-whisper",
+    "model_size": "small",
+    "compute_type": "int8",
+    "device": "cpu"
+  },
+  "processing_time_sec": 3.848,
+  "real_time_factor": 0.3032
+}

@@ -1,0 +1,11 @@
+{
+  "schema_version": "1.0",
+  "source_transcript_path": "output/WhatsApp Audio 2026-08-17 at 18.21.52_transcript.json",
+  "audio_path": "/Users/pranavmengi/Downloads/WhatsApp Audio 2026-08-17 at 18.21.52.opus",
+  "audio_duration_sec": 12.694,
+  "detected_language": "en",
+  "aspects": [],
+  "aspect_summary": {},
+  "sentiment_model": "distilbert-base-uncased-finetuned-sst-2-english",
+  "processing_time_sec": 0.009
+}

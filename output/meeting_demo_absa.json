@@ -1,0 +1,179 @@
+{
+  "schema_version": "1.0",
+  "source_transcript_path": "output/meeting_demo_transcript.json",
+  "audio_path": "data/sample_audio/meeting_demo.wav",
+  "audio_duration_sec": 34.042,
+  "detected_language": "en",
+  "aspects": [
+    {
+      "aspect": "product_quality",
+      "trigger_phrase": "build quality",
+      "segment_id": 1,
+      "segment_start": 3.28,
+      "segment_end": 6.76,
+      "context_text": "Overall, I'm really impressed with the build quality of the new hardware.",
+      "sentiment_label": "POSITIVE",
+      "sentiment_score": 0.9998
+    },
+    {
+      "aspect": "product_quality",
+      "trigger_phrase": "hardware",
+      "segment_id": 1,
+      "segment_start": 3.28,
+      "segment_end": 6.76,
+      "context_text": "Overall, I'm really impressed with the build quality of the new hardware.",
+      "sentiment_label": "POSITIVE",
+      "sentiment_score": 0.9998
+    },
+    {
+      "aspect": "product_quality",
+      "trigger_phrase": "premium",
+      "segment_id": 2,
+      "segment_start": 7.22,
+      "segment_end": 8.64,
+      "context_text": "It feels premium and durable.",
+      "sentiment_label": "POSITIVE",
+      "sentiment_score": 0.9995
+    },
+    {
+      "aspect": "product_quality",
+      "trigger_phrase": "durable",
+      "segment_id": 2,
+      "segment_start": 7.22,
+      "segment_end": 8.64,
+      "context_text": "It feels premium and durable.",
+      "sentiment_label": "POSITIVE",
+      "sentiment_score": 0.9995
+    },
+    {
+      "aspect": "customer_support",
+      "trigger_phrase": "support experience",
+      "segment_id": 3,
+      "segment_start": 9.06,
+      "segment_end": 13.1,
+      "context_text": "However, I have to say the customer support experience has been frustrating.",
+      "sentiment_label": "NEGATIVE",
+      "sentiment_score": 0.999
+    },
+    {
+      "aspect": "customer_support",
+      "trigger_phrase": "response times",
+      "segment_id": 4,
+      "segment_start": 13.5,
+      "segment_end": 18.26,
+      "context_text": "Response times average over 3 days, which isn't acceptable for enterprise clients.",
+      "sentiment_label": "NEGATIVE",
+      "sentiment_score": 0.9994
+    },
+    {
+      "aspect": "pricing",
+      "trigger_phrase": "pricing",
+      "segment_id": 5,
+      "segment_start": 18.66,
+      "segment_end": 23.44,
+      "context_text": "On pricing, the new subscription tier is competitive compared to our main rival, though",
+      "sentiment_label": "POSITIVE",
+      "sentiment_score": 0.9986
+    },
+    {
+      "aspect": "pricing",
+      "trigger_phrase": "subscription tier",
+      "segment_id": 5,
+      "segment_start": 18.66,
+      "segment_end": 23.44,
+      "context_text": "On pricing, the new subscription tier is competitive compared to our main rival, though",
+      "sentiment_label": "POSITIVE",
+      "sentiment_score": 0.9986
+    },
+    {
+      "aspect": "pricing",
+      "trigger_phrase": "onboarding fee",
+      "segment_id": 6,
+      "segment_start": 23.44,
+      "segment_end": 26.36,
+      "context_text": "some customers still find the onboarding fee a bit steep.",
+      "sentiment_label": "NEGATIVE",
+      "sentiment_score": 0.9995
+    },
+    {
+      "aspect": "delivery_logistics",
+      "trigger_phrase": "delivery",
+      "segment_id": 7,
+      "segment_start": 26.36,
+      "segment_end": 30.4,
+      "context_text": "On a positive note, the delivery logistics team has been excellent.",
+      "sentiment_label": "POSITIVE",
+      "sentiment_score": 0.9999
+    },
+    {
+      "aspect": "delivery_logistics",
+      "trigger_phrase": "logistics",
+      "segment_id": 7,
+      "segment_start": 26.36,
+      "segment_end": 30.4,
+      "context_text": "On a positive note, the delivery logistics team has been excellent.",
+      "sentiment_label": "POSITIVE",
+      "sentiment_score": 0.9999
+    },
+    {
+      "aspect": "delivery_logistics",
+      "trigger_phrase": "shipments",
+      "segment_id": 8,
+      "segment_start": 30.74,
+      "segment_end": 33.62,
+      "context_text": "Shipments are arriving two days ahead of schedule consistently.",
+      "sentiment_label": "POSITIVE",
+      "sentiment_score": 0.8042
+    },
+    {
+      "aspect": "delivery_logistics",
+      "trigger_phrase": "schedule",
+      "segment_id": 8,
+      "segment_start": 30.74,
+      "segment_end": 33.62,
+      "context_text": "Shipments are arriving two days ahead of schedule consistently.",
+      "sentiment_label": "POSITIVE",
+      "sentiment_score": 0.8042
+    }
+  ],
+  "aspect_summary": {
+    "product_quality": {
+      "aspect": "product_quality",
+      "mention_count": 4,
+      "positive_count": 4,
+      "negative_count": 0,
+      "neutral_count": 0,
+      "avg_sentiment_score": 0.9997,
+      "net_polarity": 1.0
+    },
+    "customer_support": {
+      "aspect": "customer_support",
+      "mention_count": 2,
+      "positive_count": 0,
+      "negative_count": 2,
+      "neutral_count": 0,
+      "avg_sentiment_score": 0.9992,
+      "net_polarity": -1.0
+    },
+    "pricing": {
+      "aspect": "pricing",
+      "mention_count": 3,
+      "positive_count": 2,
+      "negative_count": 1,
+      "neutral_count": 0,
+      "avg_sentiment_score": 0.9989,
+      "net_polarity": 0.3333
+    },
+    "delivery_logistics": {
+      "aspect": "delivery_logistics",
+      "mention_count": 4,
+      "positive_count": 4,
+      "negative_count": 0,
+      "neutral_count": 0,
+      "avg_sentiment_score": 0.9021,
+      "net_polarity": 1.0
+    }
+  },
+  "sentiment_model": "distilbert-base-uncased-finetuned-sst-2-english",
+  "processing_time_sec": 0.399
+}

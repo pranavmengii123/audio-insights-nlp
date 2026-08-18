@@ -1,0 +1,36 @@
+# === Phase 1: Audio Ingestion + ASR ===
+faster-whisper>=1.0.3       # CTranslate2-backed Whisper inference (CPU/CUDA only, see config.py)
+ctranslate2>=4.4.0
+pydub>=0.25.1                # audio decoding/normalization (requires system ffmpeg: `brew install ffmpeg`)
+numpy>=1.26.0
+pydantic>=2.7.0              # schema validation / Phase1->Phase2 data contract
+
+# === Cross-phase (installed now, used from Phase 2 onward) ===
+torch>=2.3.0                 # PyTorch w/ native Apple MPS backend for ABSA + summarization models
+torchaudio>=2.3.0
+
+# === Phase 2: Aspect-Based Sentiment Analysis ===
+transformers>=4.40.0         # HF `text-classification` pipeline used by phase2_absa/sentiment_engine.py
+
+# === Phase 3: Summarization + Insights ===
+# Reuses `transformers` (already required above for Phase 2's sentiment model)
+# for phase3_summary/summarizer.py's abstractive summarization pipeline
+# (sshleifer/distilbart-cnn-12-6 by default) -- no new package required.
+
+# === Phase 4: Dashboard ===
+streamlit>=1.35.0             # phase4_dashboard/app.py -- `streamlit run phase4_dashboard/app.py`
+
+# === Dev / notebook / tooling ===
+jupyter>=1.0.0
+ipykernel>=6.29.0
+tqdm>=4.66.0
+pytest>=8.2.0
+python-dotenv>=1.0.1
+
+# === Optional (uncomment if needed) ===
+# librosa>=0.10.2            # only needed if you add spectrogram-based diagnostics later
+# soundfile>=0.12.1
+# mlx-whisper                # alternative ASR engine with native Metal/MPS acceleration
+
+# Python 3.13 removed the stdlib `audioop` module; pydub still imports it directly.
+audioop-lts; python_version >= "3.13"

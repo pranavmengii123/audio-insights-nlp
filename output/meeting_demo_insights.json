@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0",
+  "source_transcript_path": "output/meeting_demo_transcript.json",
+  "source_absa_path": "output/meeting_demo_absa.json",
+  "audio_path": "data/sample_audio/meeting_demo.wav",
+  "audio_duration_sec": 34.042,
+  "detected_language": "en",
+  "executive_summary": "Overall, I'm really impressed with the build quality of the new hardware . But I have to say the customer support experience has been frustrating . Response times average over 3 days, which isn't acceptable for enterprise clients .",
+  "summarization_model": "sshleifer/distilbart-cnn-12-6",
+  "overall_sentiment": "POSITIVE",
+  "aspect_highlights": [
+    {
+      "aspect": "product_quality",
+      "sentiment_label": "POSITIVE",
+      "mention_count": 4,
+      "net_polarity": 1.0,
+      "example_quote": "Overall, I'm really impressed with the build quality of the new hardware."
+    },
+    {
+      "aspect": "delivery_logistics",
+      "sentiment_label": "POSITIVE",
+      "mention_count": 4,
+      "net_polarity": 1.0,
+      "example_quote": "On a positive note, the delivery logistics team has been excellent."
+    },
+    {
+      "aspect": "pricing",
+      "sentiment_label": "POSITIVE",
+      "mention_count": 3,
+      "net_polarity": 0.3333,
+      "example_quote": "some customers still find the onboarding fee a bit steep."
+    },
+    {
+      "aspect": "customer_support",
+      "sentiment_label": "NEGATIVE",
+      "mention_count": 2,
+      "net_polarity": -1.0,
+      "example_quote": "Response times average over 3 days, which isn't acceptable for enterprise clients."
+    }
+  ],
+  "top_positive_aspect": "product_quality",
+  "top_negative_aspect": "customer_support",
+  "action_items": [
+    "Follow up on customer support -- flagged negative in 2 mention(s) (e.g. \"Response times average over 3 days, which isn't acceptable for enterprise clients.\")."
+  ],
+  "processing_time_sec": 7.721
+}

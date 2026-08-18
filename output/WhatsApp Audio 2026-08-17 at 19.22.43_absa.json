@@ -1,0 +1,11 @@
+{
+  "schema_version": "1.0",
+  "source_transcript_path": "/Users/pranavmengi/audio_insights_nlp/output/WhatsApp Audio 2026-08-17 at 19.22.43_transcript.json",
+  "audio_path": "/Users/pranavmengi/audio_insights_nlp/data/uploads/WhatsApp Audio 2026-08-17 at 19.22.43.opus",
+  "audio_duration_sec": 30.274,
+  "detected_language": "hi",
+  "aspects": [],
+  "aspect_summary": {},
+  "sentiment_model": "distilbert-base-uncased-finetuned-sst-2-english",
+  "processing_time_sec": 0.008
+}

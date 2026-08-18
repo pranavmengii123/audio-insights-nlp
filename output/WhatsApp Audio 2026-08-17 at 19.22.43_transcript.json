@@ -1,0 +1,537 @@
+{
+  "schema_version": "1.0",
+  "audio_path": "/Users/pranavmengi/audio_insights_nlp/data/uploads/WhatsApp Audio 2026-08-17 at 19.22.43.opus",
+  "audio_duration_sec": 30.274,
+  "detected_language": "hi",
+  "language_probability": 0.8834,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 20.5,
+      "text": "अप मेरे पना कोई सी अडियो रेकोड कर के वेजो, मैंने ना एक मोडल बनाया है, वो ना अडियो सेट करता, उसे त्रन्सलेट करता है, अजला मैंने एक प्रुजेक्त बनाया है, अगला वो एक NLP, natural language processing, बो यूज करता दीप लरन्द अगला तोप्तिक है, या या मिल का, उ",
+      "avg_logprob": -0.4528,
+      "no_speech_prob": 0.3513,
+      "compression_ratio": 2.1923,
+      "words": [
+        {
+          "word": "अप",
+          "start": 0.0,
+          "end": 0.3,
+          "probability": 0.5588
+        },
+        {
+          "word": "मेरे",
+          "start": 0.3,
+          "end": 0.62,
+          "probability": 0.6113
+        },
+        {
+          "word": "पना",
+          "start": 0.62,
+          "end": 0.84,
+          "probability": 0.5326
+        },
+        {
+          "word": "कोई",
+          "start": 0.84,
+          "end": 1.08,
+          "probability": 0.7871
+        },
+        {
+          "word": "सी",
+          "start": 1.08,
+          "end": 1.26,
+          "probability": 0.5946
+        },
+        {
+          "word": "अडियो",
+          "start": 1.26,
+          "end": 1.84,
+          "probability": 0.6666
+        },
+        {
+          "word": "रेकोड",
+          "start": 1.84,
+          "end": 2.22,
+          "probability": 0.5536
+        },
+        {
+          "word": "कर",
+          "start": 2.22,
+          "end": 2.42,
+          "probability": 0.673
+        },
+        {
+          "word": "के",
+          "start": 2.42,
+          "end": 2.56,
+          "probability": 0.38
+        },
+        {
+          "word": "वेजो,",
+          "start": 2.56,
+          "end": 2.96,
+          "probability": 0.6931
+        },
+        {
+          "word": "मैंने",
+          "start": 3.12,
+          "end": 3.4,
+          "probability": 0.7857
+        },
+        {
+          "word": "ना",
+          "start": 3.4,
+          "end": 3.54,
+          "probability": 0.7051
+        },
+        {
+          "word": "एक",
+          "start": 3.54,
+          "end": 3.66,
+          "probability": 0.6207
+        },
+        {
+          "word": "मोडल",
+          "start": 3.66,
+          "end": 4.02,
+          "probability": 0.7071
+        },
+        {
+          "word": "बनाया",
+          "start": 4.02,
+          "end": 4.46,
+          "probability": 0.7907
+        },
+        {
+          "word": "है,",
+          "start": 4.46,
+          "end": 4.52,
+          "probability": 0.626
+        },
+        {
+          "word": "वो",
+          "start": 4.6,
+          "end": 4.74,
+          "probability": 0.7228
+        },
+        {
+          "word": "ना",
+          "start": 4.74,
+          "end": 4.88,
+          "probability": 0.9315
+        },
+        {
+          "word": "अडियो",
+          "start": 4.88,
+          "end": 5.34,
+          "probability": 0.9394
+        },
+        {
+          "word": "सेट",
+          "start": 5.34,
+          "end": 5.64,
+          "probability": 0.6717
+        },
+        {
+          "word": "करता,",
+          "start": 5.64,
+          "end": 5.98,
+          "probability": 0.8029
+        },
+        {
+          "word": "उसे",
+          "start": 6.06,
+          "end": 6.24,
+          "probability": 0.7897
+        },
+        {
+          "word": "त्रन्सलेट",
+          "start": 6.24,
+          "end": 6.82,
+          "probability": 0.6278
+        },
+        {
+          "word": "करता",
+          "start": 6.82,
+          "end": 7.2,
+          "probability": 0.9703
+        },
+        {
+          "word": "है,",
+          "start": 7.2,
+          "end": 7.36,
+          "probability": 0.8606
+        },
+        {
+          "word": "अजला",
+          "start": 7.68,
+          "end": 7.88,
+          "probability": 0.5146
+        },
+        {
+          "word": "मैंने",
+          "start": 7.88,
+          "end": 8.04,
+          "probability": 0.8076
+        },
+        {
+          "word": "एक",
+          "start": 8.04,
+          "end": 8.3,
+          "probability": 0.8734
+        },
+        {
+          "word": "प्रुजेक्त",
+          "start": 8.3,
+          "end": 9.0,
+          "probability": 0.7613
+        },
+        {
+          "word": "बनाया",
+          "start": 9.0,
+          "end": 9.36,
+          "probability": 0.9747
+        },
+        {
+          "word": "है,",
+          "start": 9.36,
+          "end": 9.46,
+          "probability": 0.8471
+        },
+        {
+          "word": "अगला",
+          "start": 9.56,
+          "end": 9.8,
+          "probability": 0.583
+        },
+        {
+          "word": "वो",
+          "start": 9.8,
+          "end": 10.06,
+          "probability": 0.5626
+        },
+        {
+          "word": "एक",
+          "start": 10.06,
+          "end": 10.74,
+          "probability": 0.3412
+        },
+        {
+          "word": "NLP,",
+          "start": 10.74,
+          "end": 11.16,
+          "probability": 0.7692
+        },
+        {
+          "word": "natural",
+          "start": 11.44,
+          "end": 12.16,
+          "probability": 0.4697
+        },
+        {
+          "word": "language",
+          "start": 12.16,
+          "end": 12.68,
+          "probability": 0.9554
+        },
+        {
+          "word": "processing,",
+          "start": 12.68,
+          "end": 13.1,
+          "probability": 0.5023
+        },
+        {
+          "word": "बो",
+          "start": 13.28,
+          "end": 13.36,
+          "probability": 0.5754
+        },
+        {
+          "word": "यूज",
+          "start": 13.36,
+          "end": 13.56,
+          "probability": 0.5801
+        },
+        {
+          "word": "करता",
+          "start": 13.56,
+          "end": 13.82,
+          "probability": 0.6584
+        },
+        {
+          "word": "दीप",
+          "start": 13.82,
+          "end": 14.12,
+          "probability": 0.5068
+        },
+        {
+          "word": "लरन्द",
+          "start": 14.12,
+          "end": 14.5,
+          "probability": 0.55
+        },
+        {
+          "word": "अगला",
+          "start": 14.5,
+          "end": 14.82,
+          "probability": 0.7252
+        },
+        {
+          "word": "तोप्तिक",
+          "start": 14.82,
+          "end": 15.22,
+          "probability": 0.6312
+        },
+        {
+          "word": "है,",
+          "start": 15.22,
+          "end": 15.28,
+          "probability": 0.7021
+        },
+        {
+          "word": "या",
+          "start": 15.62,
+          "end": 15.86,
+          "probability": 0.6789
+        },
+        {
+          "word": "या",
+          "start": 15.86,
+          "end": 15.9,
+          "probability": 0.6
+        },
+        {
+          "word": "मिल",
+          "start": 15.9,
+          "end": 16.16,
+          "probability": 0.6663
+        },
+        {
+          "word": "का,",
+          "start": 16.16,
+          "end": 16.36,
+          "probability": 0.6809
+        },
+        {
+          "word": "उ",
+          "start": 16.72,
+          "end": 20.5,
+          "probability": 0.851
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 20.5,
+      "end": 29.14,
+      "text": "मैंने प्रुजेक्त बनाया है, उस में अडियो बी बोडलो के वो उसको पुरे समराइस कर के देगा, अब मेंको भेडिना मैं अप वो समवरी और दाश्वोड वेजिंगा वोसके धिप्लोए कर के है।",
+      "avg_logprob": -0.4642,
+      "no_speech_prob": 0.0168,
+      "compression_ratio": 2.0558,
+      "words": [
+        {
+          "word": "मैंने",
+          "start": 20.5,
+          "end": 21.2,
+          "probability": 0.31
+        },
+        {
+          "word": "प्रुजेक्त",
+          "start": 21.2,
+          "end": 21.58,
+          "probability": 0.52
+        },
+        {
+          "word": "बनाया",
+          "start": 21.58,
+          "end": 21.92,
+          "probability": 0.667
+        },
+        {
+          "word": "है,",
+          "start": 21.92,
+          "end": 21.94,
+          "probability": 0.6483
+        },
+        {
+          "word": "उस",
+          "start": 22.02,
+          "end": 22.14,
+          "probability": 0.7586
+        },
+        {
+          "word": "में",
+          "start": 22.14,
+          "end": 22.4,
+          "probability": 0.6039
+        },
+        {
+          "word": "अडियो",
+          "start": 22.4,
+          "end": 22.96,
+          "probability": 0.3748
+        },
+        {
+          "word": "बी",
+          "start": 22.96,
+          "end": 23.12,
+          "probability": 0.5077
+        },
+        {
+          "word": "बोडलो",
+          "start": 23.12,
+          "end": 23.42,
+          "probability": 0.6052
+        },
+        {
+          "word": "के",
+          "start": 23.42,
+          "end": 23.56,
+          "probability": 0.4451
+        },
+        {
+          "word": "वो",
+          "start": 23.56,
+          "end": 23.68,
+          "probability": 0.7196
+        },
+        {
+          "word": "उसको",
+          "start": 23.68,
+          "end": 23.96,
+          "probability": 0.6533
+        },
+        {
+          "word": "पुरे",
+          "start": 23.96,
+          "end": 24.16,
+          "probability": 0.6931
+        },
+        {
+          "word": "समराइस",
+          "start": 24.16,
+          "end": 24.66,
+          "probability": 0.6941
+        },
+        {
+          "word": "कर",
+          "start": 24.66,
+          "end": 24.82,
+          "probability": 0.8728
+        },
+        {
+          "word": "के",
+          "start": 24.82,
+          "end": 24.96,
+          "probability": 0.5635
+        },
+        {
+          "word": "देगा,",
+          "start": 24.96,
+          "end": 25.24,
+          "probability": 0.8936
+        },
+        {
+          "word": "अब",
+          "start": 25.74,
+          "end": 25.92,
+          "probability": 0.4953
+        },
+        {
+          "word": "मेंको",
+          "start": 25.92,
+          "end": 26.14,
+          "probability": 0.7372
+        },
+        {
+          "word": "भेडिना",
+          "start": 26.14,
+          "end": 26.48,
+          "probability": 0.5536
+        },
+        {
+          "word": "मैं",
+          "start": 26.48,
+          "end": 26.6,
+          "probability": 0.8278
+        },
+        {
+          "word": "अप",
+          "start": 26.6,
+          "end": 26.72,
+          "probability": 0.8159
+        },
+        {
+          "word": "वो",
+          "start": 26.72,
+          "end": 26.82,
+          "probability": 0.3787
+        },
+        {
+          "word": "समवरी",
+          "start": 26.82,
+          "end": 27.36,
+          "probability": 0.5554
+        },
+        {
+          "word": "और",
+          "start": 27.36,
+          "end": 27.48,
+          "probability": 0.6756
+        },
+        {
+          "word": "दाश्वोड",
+          "start": 27.48,
+          "end": 27.9,
+          "probability": 0.6156
+        },
+        {
+          "word": "वेजिंगा",
+          "start": 27.9,
+          "end": 28.28,
+          "probability": 0.6648
+        },
+        {
+          "word": "वोसके",
+          "start": 28.28,
+          "end": 28.48,
+          "probability": 0.5979
+        },
+        {
+          "word": "धिप्लोए",
+          "start": 28.48,
+          "end": 28.82,
+          "probability": 0.5962
+        },
+        {
+          "word": "कर",
+          "start": 28.82,
+          "end": 29.0,
+          "probability": 0.604
+        },
+        {
+          "word": "के",
+          "start": 29.0,
+          "end": 29.14,
+          "probability": 0.5243
+        },
+        {
+          "word": "है।",
+          "start": 29.14,
+          "end": 29.14,
+          "probability": 0.5442
+        }
+      ]
+    }
+  ],
+  "model_info": {
+    "engine": "faster-whisper",
+    "model_size": "small",
+    "compute_type": "int8",
+    "device": "cpu"
+  },
+  "processing_time_sec": 20.267,
+  "real_time_factor": 0.6695
+}

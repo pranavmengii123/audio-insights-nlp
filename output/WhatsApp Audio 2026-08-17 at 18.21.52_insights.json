@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "source_transcript_path": "output/WhatsApp Audio 2026-08-17 at 18.21.52_transcript.json",
+  "source_absa_path": "output/WhatsApp Audio 2026-08-17 at 18.21.52_absa.json",
+  "audio_path": "/Users/pranavmengi/Downloads/WhatsApp Audio 2026-08-17 at 18.21.52.opus",
+  "audio_duration_sec": 12.694,
+  "detected_language": "en",
+  "executive_summary": "I think we need to work on this project very soon. This project has to be submitted to our HOD as soon as possible.",
+  "summarization_model": "sshleifer/distilbart-cnn-12-6",
+  "overall_sentiment": "NEUTRAL",
+  "aspect_highlights": [],
+  "top_positive_aspect": null,
+  "top_negative_aspect": null,
+  "action_items": [],
+  "processing_time_sec": 0.009
+}
